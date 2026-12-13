@@ -43,3 +43,7 @@ Para ler tudo sobre formas de poluição electromagnética & fotónica capazes d
 Quer saber mais sobre quem está a trabalhar para este projecto?
 
 - [Miguel Tomas](https://github.com/mtpsilva)
+
+**Queres participar activamente neste projecto?** <br>
+Envia uma mensagem por WhatsApp para +351 960 291 325 e indica o teu nome com um link para um perfil online onde seja possível ler um pouco sobre ti (por exemplo, Linkedin, GitHub, Stack OverFlow). Inclui uma breve descrição de como pretendes colaborar. <br>
+Muito Agradecido. Bom trabalho.
