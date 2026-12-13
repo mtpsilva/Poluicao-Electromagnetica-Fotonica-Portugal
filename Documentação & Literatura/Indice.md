@@ -42,7 +42,7 @@
 ## 🔸 Deteção e Monitorização da Poluição Electromagnética & Fotónica
 - [Lista de hardware de electrónica aberto]()
 - [Lista de software aberto]()
-- [Lista de outros projectos relacionados]()
+- [Lista de outros projectos relacionados](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Similar-Projects)
 
 ## 🔸 Plataforma para armazenamento de dados de monitorização da Poluição eletromagnética
 
@@ -50,9 +50,9 @@
 
 - [What is a Sensory Overload in a Person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-a-Sensory-Overload-in-a-Person)
 - [What is sensory wireless aggression at a distance ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Wireless-Aggression-at-a-Distance)
-- [what is wireless Electronic Harassment: of a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Electronic-Harassment:-of-a-Person)
-- [what is wireless Sensory Substitution in a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Sensory-Substitution-in-a-Person)
-- [what is Sensory Manipulation through Technology ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Manipulation-Through-Technology)
+- [What is wireless Electronic Harassment of a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Electronic-Harassment:-of-a-Person)
+- [What is wireless Sensory Substitution in a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Sensory-Substitution-in-a-Person)
+- [What is Sensory Manipulation through Technology ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Manipulation-Through-Technology)
 
 - [How Can Earth's Natural Wireless Aggressions be Detected](https://github.com/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal/blob/main/Documentação%20%26%20Literatura/planeta%3FTerra.md)
 
