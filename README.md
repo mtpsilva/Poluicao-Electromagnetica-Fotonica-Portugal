@@ -34,7 +34,8 @@ O objectivo deste projecto é reunir pessoas, cidadãos portugueses,  interessad
 - disponibilizar soluções de hardware de eletrónica capazes de monitorizar a radiação eletromagnética e fotónica no formato open hardware, de muito baixo custo e acessíveis ao comum do cidadão para utilizar na sua cidade , em casa ou no trabalho
 - disponibilizar soluções de software para monitorização em tempo real da poluição eletromagnética & fotónica
 - disponibilizar de forma gratuita uma plataforma de recolha de dados sobre a monitorização da poluição eletromagnética & fotónica através de uma API e interface gráfica e disponibilizar os dados no formato OPEN Data    
-Procura-se
+
+**Procura-se**
 - programadores informáticos com disponibilidade para programar no formato open source no GitHub
 - desenhadores de placas de circuito impresso com disponibilidade para desenhar circuitos eletrónicos em KiCad e disponibilizar no formato open hardware no GitHub
 
