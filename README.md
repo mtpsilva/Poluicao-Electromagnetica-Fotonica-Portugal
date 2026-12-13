@@ -24,8 +24,10 @@
 
 # Objectivo Deste Projecto
 O objectivo deste projecto é reunir pessoas, cidadãos portugueses,  interessados em saber mais sobre os efeitos para a saúde humana da poluição electromagnética e fotónica, em particular toda aquela biocompatível com a biologia do corpo humano e capaz de causar algum tipo de interferência , manipulação ou dano. 
-Este projecto convida todos os inventores, hobbists , makers e empreendedores a desenvolver soluções de hardware de eletrónica e também soluções de software no formato OPEN (open source , open data, open hardware electronics).
-Lista de trabalhos
+
+**Este projecto convida todos os inventores, hobbists , makers e empreendedores a desenvolver soluções de hardware de eletrónica e também soluções de software no formato OPEN (open source , open data, open hardware electronics).**
+
+**Lista de trabalhos**
 - construir uma comunidade online e no futuro constituir uma associação portuguesa para a monitorização da poluição eletromagnética & fotónica em Portugal
 - candidatar-se a projectos de apoio financeiro estatais enquanto organização sem fins lucrativos
 - contactar câmaras municipais para a instalação de dispositivos inteligentes de monitorização da poluição eletromagnética & fotónica nas ruas da cidade
