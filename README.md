@@ -23,7 +23,7 @@
 **Navegação** | [Poluição Electromagnética & Fotónica em Portugal](https://github.com/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal/tree/main) >> Pagina Inicial
 
 # Objectivo Deste Projecto
-O objectivo deste projecto é reunir pessoas, cidadãos portugueses,  interessados em saber mais sobre os efeitos para a saúde humana da poluição electromagnética e fotónica, em particular toda aquela biocompatível com a biologia do corpo humano e capaz de causar algum tipo de interferência , manipulação ou dano. 
+O objectivo deste projecto é reunir pessoas, cidadãos portugueses,  interessados em saber mais sobre os efeitos para a saúde humana da poluição electromagnética e fotónica, em particular toda aquela biocompatível com a biologia do corpo humano e capaz de causar algum tipo de interferência , manipulação ou dano. Desenvolver soluções de hardware de eletrónica aberta e também soluções de software aberto para a deteção e monitorização da radiação electromagnética e fotónica em espaços públicos e privados como edifícios e automóveis. 
 
 **Este projecto convida todos os inventores, hobbists , makers e empreendedores a desenvolver soluções de hardware de eletrónica e também soluções de software no formato OPEN (open source , open data, open hardware electronics).**
 
