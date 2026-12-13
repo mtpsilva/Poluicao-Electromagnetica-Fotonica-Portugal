@@ -16,7 +16,7 @@
   
 <div align="right">
     <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
- <a href="https://github-com.translate.goog/aeonSolutions?_x_tr_sl=en&_x_tr_tl=nl&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
+ <a href="https://github-com.translate.goog/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal?_x_tr_sl=pt&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
 <sup> Last update 13-12-2026 </sup>
 </div>
 
