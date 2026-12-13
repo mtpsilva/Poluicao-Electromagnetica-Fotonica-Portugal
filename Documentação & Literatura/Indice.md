@@ -34,7 +34,7 @@
 - [Introdução]()
 - [Olhos]()
 - [ouvios]()
-- [musculos]()
+- [um qualquer músculo no corpo humano]()
 
 ## 🔸 Frequências Electromagnéticas compatíveis com a biologia do corpo humano
 - [Lista de frequências]()
