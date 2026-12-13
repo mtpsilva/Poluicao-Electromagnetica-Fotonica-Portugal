@@ -38,7 +38,9 @@
 - [Lista de frequências]()
 
 ## 4. Deteção e Monitorização da Poluição Electromagnética & Fotónica
-- [Lista de hardware de electrónica aberto]
+- [Lista de hardware de electrónica aberto]()
+- [Lista de software aberto]()
+- [Lista de outros projectos relacionados]()
 
 ## 5. Plataforma para armazenamento de dados de monitorização da Poluição eletromagnética
 
