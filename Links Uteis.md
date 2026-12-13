@@ -66,6 +66,7 @@ Are you curious about the world? Then this is the place for you. Here you'll be 
 
 ### Portugal
 - [Autoridade Nacional de Telecomunicações (ANACOM)](https://www.anacom.pt/render.jsp?categoryId=347117)
+- [Sociedade Portuguesa de Proteção Contra Radiações (SPPCR)](https://www.sppcr.pt)
 
 ### Other Useful websites and links
 - [Sound from ultrasound (Wikipedia)](https://en.wikipedia.org/wiki/Sound_from_ultrasound)
