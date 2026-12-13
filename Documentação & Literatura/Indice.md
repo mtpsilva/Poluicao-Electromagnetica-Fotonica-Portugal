@@ -23,3 +23,17 @@
 
 # Indice
 
+## 1. Introducao
+- [Conceitos básicos de campos elétricos e magnéticos]()
+- [O que é a poluição eletromagnética]()
+- [O que e a poluicao fotonica]()
+
+
+## 2. Frequências Electromagnéticas compatíveis com a biologia do corpo humano
+- [Lista de frequências]()
+
+<br>
+<br>
+
+### Quer contribuir para este projecto?
+A todos/as que queiram contribuir para este projecto basta fazer um "fork" deste repositório de dados para o seu perfil para poder começar a adicionar conteúdos e contribuir. 
