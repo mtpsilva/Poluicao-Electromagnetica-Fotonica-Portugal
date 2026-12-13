@@ -45,6 +45,10 @@
 - [Lista de outros projectos relacionados](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Similar-Projects)
 
 ## 🔸 Plataforma para armazenamento de dados de monitorização da Poluição eletromagnética
+- [Missão / objetivo / finalidade]()
+- [Quem pode utilizar e ligar-se à plataforma]()
+- [API aberta]()
+- [Dados Abertos]()
 
 ## 🔸 How Can Wireless Aggressions, Such as Microwaves and Lasers, be Detected
 
