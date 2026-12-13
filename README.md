@@ -34,13 +34,18 @@ Visite a nossa pagina no Facebook: <br>
 # Documentação & Literatura
 Para ler tudo sobre formas de poluição electromagnética & fotónica capazes de interferir , manipular e até causar dano na biologia do corpo humano, navegue até ao WIKI no menu acima desta página.
 
+<br>
+
+# Projectos relacionados e Links úteis
+- [AeonLabs Safety & Health](https://github.com/aeonSolutions/AeonLabs-Safety-Health) - repositório de dados aqui no GitHub com open hardware de eletrônica feito em KiCad e também firmware para microcontroladores ESP32
+- [CSafe Living Technologies](https://safelivingtechnologies.com/safe-tech/?https://safelivingtechnologies.com/products/emf-bed-canopy) - empresa canadiana que vende dispositivos de deteção da radiação eletromagnética calibrados e a um preço acessível 
 
 <br>
 <br>
 <br>
 
 ## Mantainers deste Projecto
-Quer saber mais sobre quem está a trabalhar para este projecto?
+Queres saber mais sobre quem está a trabalhar neste projecto?
 
 - [Miguel Tomas](https://github.com/mtpsilva)
 
