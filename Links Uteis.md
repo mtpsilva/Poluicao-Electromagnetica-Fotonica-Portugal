@@ -6,12 +6,13 @@ Alternating fields with an extremely low frequency generate an electric current 
 
 for the electric field, the limit is 5 kilovolts per meter (5000 V/m or 5 kV/m);
 for the magnetic field, the limit is 100 microtesla (100 µT).
-Want to know more?
 
-www.bbemg.ulg.ac.be (Belgian BioElectroMagnetic Group)
-www.milieurapport.be (research reports about the high-voltage network)
-www.who.int/peh-emf/en (World Health Organisation - electromagnetic fields)
-www.health.fgov.be/CSS_HGR (advice and recommendations of the Superior Health Council)
+Want to know more?
+- www.bbemg.ulg.ac.be (Belgian BioElectroMagnetic Group)
+- www.milieurapport.be (research reports about the high-voltage network)
+- www.who.int/peh-emf/en (World Health Organization - electromagnetic fields)
+- www.health.fgov.be/CSS_HGR (advice and recommendations of the Superior Health Council)
+
 View the official PDF document:
 https://www.health.belgium.be/sites/default/files/uploads/fields/fpshealth_theme_file/19104217/Infofiche%20Electriciteit%20en%20gezondheid_EN_definitieve%20versie.pdf
 
@@ -19,8 +20,8 @@ https://www.health.belgium.be/sites/default/files/uploads/fields/fpshealth_theme
 US National Library
 "Possible Effects of Radiofrequency Electromagnetic Field Exposure on Central Nerve System"
 
-
+![](https://github.com/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal/blob/main/media/emf_head_paper.jpeg)
 
 
 Journal of NeuroEngineering and Rehabilitation
-"Neuron matters: neuromodulation with electromagnetic stimulation must consider neurons as dynamic identities"
+["Neuron matters: neuromodulation with electromagnetic stimulation must consider neurons as dynamic identities"](https://jneuroengrehab.biomedcentral.com/articles/10.1186/s12984-022-01094-4)
