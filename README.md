@@ -4,7 +4,6 @@
  [![Donativos](https://img.shields.io/badge/donate-$-brown.svg?style=for-the-badge)](http://paypal.me/mtpsilva)
  [![Deixe uma mensagem de agradecimentos](https://img.shields.io/badge/Say%20Thanks-!-yellow.svg?style=for-the-badge)](https://saythanks.io/to/mtpsilva)
 ![](https://img.shields.io/github/last-commit/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal?style=for-the-badge)
-<img src="https://us-central1-trackgit-analytics.cloudfunctions.net/token/ping/lzwdwcqutqum6p5xe9dl" alt="trackgit-views" />
 ![](https://views.whatilearened.today/views/github/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal.svg)
 [![Open Source Love svg1](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](#)
 [![GitHub Forks](https://img.shields.io/github/forks/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal.svg?style=social&label=Fork&maxAge=2592000)](https://www.github.com/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal/fork)
