@@ -23,27 +23,39 @@
 
 # Indice
 
-## 1. Introducao
+## 🔸 1. Introducao
 - [Conceitos básicos de campos elétricos e magnéticos]()
 - [O que é a poluição eletromagnética]()
 - [O que e a poluicao fotonica]()
 - [Where to Complain, Where & How to Report](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Where-to-Complaint,-Where-&-How-to-Report)
 
-## 2. biossensores no corpo humano
+## 🔸 2. biossensores no corpo humano
+   Humans have 5 main senses: vision, hearing, smell, touch, and taste. Our sensors include the eyes, ears, nose, skin, and tongue. Additional sensors include temperature sensors, body position sensors, balance sensors, and blood acidity sensors. Continue reading
 - [Introdução]()
 - [Olhos]()
 - [ouvios]()
 - [musculos]()
 
-## 3. Frequências Electromagnéticas compatíveis com a biologia do corpo humano
+## 🔸 3. How Can Wireless Aggressions, Such as Microwaves and Lasers, be Detected
+
+- [What is a Sensory Overload in a Person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-a-Sensory-Overload-in-a-Person)
+- [What is sensory wireless aggression at a distance ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Wireless-Aggression-at-a-Distance)
+- [what is wireless Electronic Harassment: of a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Electronic-Harassment:-of-a-Person)
+- [what is wireless Sensory Substitution in a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Sensory-Substitution-in-a-Person)
+- [what is Sensory Manipulation through Technology ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Manipulation-Through-Technology)
+
+-[How Can Earth's Natural Wireless Aggressions be Detected]()
+
+
+## 🔸 4. Frequências Electromagnéticas compatíveis com a biologia do corpo humano
 - [Lista de frequências]()
 
-## 4. Deteção e Monitorização da Poluição Electromagnética & Fotónica
+## 🔸 5. Deteção e Monitorização da Poluição Electromagnética & Fotónica
 - [Lista de hardware de electrónica aberto]()
 - [Lista de software aberto]()
 - [Lista de outros projectos relacionados]()
 
-## 5. Plataforma para armazenamento de dados de monitorização da Poluição eletromagnética
+## 🔸 6. Plataforma para armazenamento de dados de monitorização da Poluição eletromagnética
 
 <br>
 <br>
