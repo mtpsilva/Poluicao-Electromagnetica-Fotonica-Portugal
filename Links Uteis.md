@@ -15,13 +15,13 @@
   
 <div align="right">
     <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
- <a href="https://github-com.translate.goog/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal?_x_tr_sl=pt&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
+ <a href="https://github-com.translate.goog/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal/blob/main/Links%20Uteis.md?_x_tr_sl=pt-PT&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
 <sup> Last update 13-12-2026 </sup>
 </div>
 
 **Navegação** | [Poluição Electromagnética & Fotónica em Portugal](https://github.com/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal/tree/main) >> [Página Inicial](https://github.com/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal) >> Links Úteis
 
-# Links Uteis
+# Links Úteis
 Below is a list of links with useful information about these kinds of abusive and, many times, criminal and terrorist uses.
 
 Exposure limits * Electric and magnetic fields in daily life * Regulation and control * Research and recommendations
