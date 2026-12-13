@@ -31,7 +31,7 @@ Visite a nossa pagina no Facebook: <br>
 
 <br>
 
-# Documentacao & Literature
+# Documentação & Literatura
 Para ler tudo sobre formas de poluição electromagnética & fotónica capazes de interferir , manipular e até causar dano na biologia do corpo humano, navegue até ao WIKI no menu acima desta página.
 
 
