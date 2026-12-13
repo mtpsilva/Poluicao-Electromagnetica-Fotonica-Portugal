@@ -44,7 +44,7 @@
 - [what is wireless Sensory Substitution in a person ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Wireless-Sensory-Substitution-in-a-Person)
 - [what is Sensory Manipulation through Technology ?](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/What-is-Sensory-Manipulation-Through-Technology)
 
-- [How Can Earth's Natural Wireless Aggressions be Detected]()
+- [How Can Earth's Natural Wireless Aggressions be Detected](https://github.com/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal/blob/main/Documentação%20%26%20Literatura/planeta%3FTerra.md)
 
 
 ## 🔸 4. Frequências Electromagnéticas compatíveis com a biologia do corpo humano
