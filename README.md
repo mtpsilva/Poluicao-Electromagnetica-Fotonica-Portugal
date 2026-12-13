@@ -50,7 +50,7 @@ Visite a nossa pagina no Facebook: <br>
 <br>
 
 # Documentação & Literatura
-Para ler tudo sobre formas de poluição electromagnética & fotónica capazes de interferir , manipular e até causar dano na biologia do corpo humano, navegue até ao WIKI no menu acima desta página ou clique [aqui](https://github.com/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal/wiki).
+Para ler tudo sobre formas de poluição electromagnética & fotónica capazes de interferir , manipular e até causar dano na biologia do corpo humano, navegue até ao WIKI no menu acima desta página ou clique [aqui](https://github.com/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal/tree/main/Documentação%20%26%20Literatura).
 
 <br>
 
