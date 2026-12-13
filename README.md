@@ -58,7 +58,7 @@ Para ler tudo sobre formas de poluição electromagnética & fotónica capazes d
 - [AeonLabs Safety & Health](https://github.com/aeonSolutions/AeonLabs-Safety-Health) - repositório de dados aqui no GitHub com open hardware de eletrônica feito em KiCad e também firmware para microcontroladores ESP32
 - [CSafe Living Technologies](https://safelivingtechnologies.com/safe-tech/?https://safelivingtechnologies.com/products/emf-bed-canopy) - empresa canadiana que vende dispositivos de deteção da radiação eletromagnética calibrados e a um preço acessível
 
-Para ver uma lista de projectos relacionados, clique [aqui]().
+Para ver uma lista de projectos relacionados, clique [aqui](https://github.com/aeonSolutions/AeonLabs-Safety-Health/wiki/Similar-Projects).
 
 Para ver uma lista de links úteis, clique [aqui](https://github.com/mtpsilva/Poluicao-Electromagnetica-Fotonica-Portugal/blob/main/Links%20Uteis.md).
 
