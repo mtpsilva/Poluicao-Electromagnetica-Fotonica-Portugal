@@ -39,6 +39,7 @@ O objectivo deste projecto é reunir pessoas, cidadãos portugueses,  interessad
 **Procura-se**
 - programadores informáticos com disponibilidade para programar no formato open source no GitHub
 - desenhadores de placas de circuito impresso com disponibilidade para desenhar circuitos eletrónicos em KiCad e disponibilizar no formato open hardware no GitHub
+- pessoas com vontade e conhecimento e disponíveis para contribuir para este projecto aqui no GitHub
 - donativos para pagar custos
   
 <br>
