@@ -28,9 +28,19 @@
 - [O que é a poluição eletromagnética]()
 - [O que e a poluicao fotonica]()
 
+## 2. biossensores no corpo humano
+- [Introdução]()
+- [Olhos]()
+- [ouvios]()
+- [musculos]()
 
-## 2. Frequências Electromagnéticas compatíveis com a biologia do corpo humano
+## 3. Frequências Electromagnéticas compatíveis com a biologia do corpo humano
 - [Lista de frequências]()
+
+## 4. Deteção e Monitorização da Poluição Electromagnética & Fotónica
+- [Lista de hardware de electrónica aberto]
+
+## 5. Plataforma para armazenamento de dados de monitorização da Poluição eletromagnética
 
 <br>
 <br>
